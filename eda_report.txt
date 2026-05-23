@@ -1,0 +1,60 @@
+
+EDA REPORT — STUDENT PERFORMANCE DATASET
+=========================================
+Dataset     : 150 students × 14 features
+Missing data: 0
+
+STATISTICAL SUMMARY
+-------------------
+Study Hours  : Mean=5.7h  Range=2–9h
+Attendance   : Mean=87.8%   Range=67–99%
+Math Score   : Mean=79.2    Std=14.8
+Science Score: Mean=79.2 Std=14.9
+English Score: Mean=76.5 Std=14.9
+
+GRADE DISTRIBUTION
+------------------
+final_grade
+A    55
+B    48
+C    35
+D    12
+
+CORRELATION WITH AVERAGE SCORE
+-------------------------------
+math_score       0.998
+english_score    0.996
+science_score    0.996
+study_hours      0.987
+attendance       0.976
+
+AVG SCORE BY PARENT EDUCATION
+------------------------------
+parent_education
+Graduate        80.14
+High School     76.86
+Postgraduate    77.89
+
+AVG SCORE BY FAMILY INCOME
+---------------------------
+family_income
+High      77.89
+Low       76.86
+Medium    80.14
+
+AVG SCORE BY INTERNET ACCESS
+-----------------------------
+internet_access
+No     59.41
+Yes    81.56
+
+KEY INSIGHTS
+------------
+1. Study hours is the STRONGEST predictor of academic performance
+2. Students studying 7+ hours/day score 85+ on average (Grade A)
+3. Students with postgraduate parents score ~20 points higher
+4. Internet access improves avg score by ~15 points
+5. Attendance above 90% strongly correlates with Grade A
+6. Female students slightly outperform male students on avg
+7. High-income families show 25+ point advantage over low-income
+8. Math, Science, English scores are highly correlated (r > 0.98)

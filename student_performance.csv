@@ -1,0 +1,151 @@
+student_id,gender,age,study_hours,attendance,math_score,science_score,english_score,sports,internet_access,parent_education,family_income,final_grade
+1001,Male,16,6,88,80,78,79,Yes,Yes,High School,Low,B
+1002,Male,18,8,97,93,90,88,Yes,Yes,High School,Low,A
+1003,Male,18,5,87,77,79,75,Yes,Yes,Graduate,Medium,B
+1004,Male,17,6,93,85,82,85,Yes,Yes,High School,Low,B
+1005,Female,17,6,88,80,83,76,Yes,Yes,High School,Low,B
+1006,Female,16,7,98,88,89,84,Yes,Yes,Postgraduate,High,A
+1007,Female,18,3,75,58,59,54,No,Yes,Postgraduate,High,C
+1008,Male,16,5,88,74,71,74,Yes,Yes,High School,Low,B
+1009,Male,17,6,90,84,87,80,Yes,Yes,High School,Low,B
+1010,Female,17,5,87,74,76,73,Yes,Yes,Postgraduate,High,B
+1011,Male,18,5,83,75,75,71,Yes,Yes,Postgraduate,High,B
+1012,Male,18,7,98,92,95,86,Yes,Yes,High School,Low,A
+1013,Male,17,8,99,93,91,91,Yes,Yes,Postgraduate,High,A
+1014,Female,16,9,99,99,99,94,No,Yes,High School,Low,A
+1015,Male,18,6,92,83,83,81,Yes,Yes,Graduate,Medium,B
+1016,Female,16,4,81,68,65,68,Yes,Yes,High School,Low,C
+1017,Male,18,8,99,93,93,90,Yes,Yes,Postgraduate,High,A
+1018,Female,18,6,91,85,82,84,Yes,Yes,Postgraduate,High,B
+1019,Female,18,7,92,88,88,83,No,Yes,High School,Low,A
+1020,Female,18,4,81,65,68,64,No,Yes,High School,Low,C
+1021,Female,16,2,71,53,53,47,Yes,No,Graduate,Medium,D
+1022,Male,16,5,86,72,69,71,Yes,Yes,Graduate,Medium,B
+1023,Male,18,4,78,70,70,68,Yes,Yes,Graduate,Medium,C
+1024,Female,16,5,87,74,74,73,No,Yes,Graduate,Medium,B
+1025,Female,16,5,83,72,71,66,Yes,Yes,Postgraduate,High,C
+1026,Male,16,3,77,63,60,58,Yes,Yes,High School,Low,C
+1027,Female,16,5,84,77,77,72,Yes,Yes,Postgraduate,High,B
+1028,Female,16,9,99,99,97,93,Yes,Yes,Postgraduate,High,A
+1029,Female,17,8,99,96,99,95,Yes,Yes,Postgraduate,High,A
+1030,Male,16,8,99,95,98,95,Yes,Yes,High School,Low,A
+1031,Male,16,5,86,75,73,72,Yes,Yes,High School,Low,B
+1032,Female,17,5,88,72,72,72,Yes,Yes,High School,Low,B
+1033,Male,16,5,83,75,75,72,Yes,Yes,High School,Low,B
+1034,Female,16,4,80,65,65,61,No,No,Graduate,Medium,C
+1035,Female,16,5,84,73,70,71,Yes,Yes,Postgraduate,High,B
+1036,Female,16,2,71,54,55,54,Yes,Yes,Postgraduate,High,D
+1037,Male,16,3,76,58,60,58,Yes,Yes,Graduate,Medium,C
+1038,Male,18,5,86,76,73,74,Yes,Yes,High School,Low,B
+1039,Female,18,7,94,87,89,86,No,Yes,High School,Low,A
+1040,Female,17,4,82,70,69,67,No,Yes,High School,Low,C
+1041,Female,18,3,72,62,60,60,No,Yes,Graduate,Medium,C
+1042,Male,16,7,94,87,87,87,Yes,Yes,Postgraduate,High,A
+1043,Female,18,2,72,57,58,53,Yes,Yes,Graduate,Medium,C
+1044,Male,16,4,79,67,68,62,Yes,No,High School,Low,C
+1045,Female,18,9,99,99,96,93,No,Yes,Graduate,Medium,A
+1046,Male,16,7,98,87,89,83,Yes,Yes,High School,Low,A
+1047,Female,18,8,99,93,90,87,Yes,Yes,Postgraduate,High,A
+1048,Male,17,4,80,66,63,62,Yes,No,High School,Low,C
+1049,Female,16,5,87,72,71,72,No,Yes,Postgraduate,High,B
+1050,Male,16,4,83,71,69,68,Yes,Yes,High School,Low,C
+1051,Female,17,5,84,73,76,72,Yes,Yes,Graduate,Medium,B
+1052,Male,17,5,83,78,78,74,Yes,Yes,Graduate,Medium,B
+1053,Male,16,2,72,52,52,48,Yes,No,High School,Low,D
+1054,Female,17,8,99,99,99,95,Yes,Yes,High School,Low,A
+1055,Female,16,6,87,79,80,76,No,Yes,Postgraduate,High,B
+1056,Female,17,3,75,62,60,58,Yes,No,High School,Low,C
+1057,Male,17,8,97,98,97,96,Yes,Yes,Graduate,Medium,A
+1058,Male,18,6,91,81,83,78,Yes,Yes,Graduate,Medium,B
+1059,Female,18,6,91,80,78,77,No,Yes,Postgraduate,High,B
+1060,Male,18,6,90,83,86,77,Yes,Yes,Graduate,Medium,B
+1061,Female,16,8,99,97,98,96,No,Yes,Graduate,Medium,A
+1062,Female,17,5,86,75,78,75,Yes,Yes,Postgraduate,High,B
+1063,Male,17,7,92,92,95,87,Yes,Yes,Postgraduate,High,A
+1064,Female,16,5,83,72,69,67,No,Yes,Postgraduate,High,C
+1065,Male,17,8,99,97,95,96,Yes,Yes,Postgraduate,High,A
+1066,Female,17,8,98,94,96,93,Yes,Yes,High School,Low,A
+1067,Female,16,4,83,70,71,67,Yes,Yes,High School,Low,C
+1068,Female,16,9,99,99,99,97,No,Yes,Graduate,Medium,A
+1069,Female,18,9,99,99,99,96,No,Yes,Graduate,Medium,A
+1070,Male,18,6,93,85,86,82,Yes,Yes,Postgraduate,High,B
+1071,Male,17,9,99,99,98,94,Yes,Yes,Graduate,Medium,A
+1072,Female,17,3,73,59,57,56,Yes,Yes,High School,Low,C
+1073,Female,17,7,96,89,89,83,Yes,Yes,Graduate,Medium,A
+1074,Female,18,2,73,57,58,54,No,Yes,Graduate,Medium,C
+1075,Female,17,8,99,98,99,96,Yes,Yes,Graduate,Medium,A
+1076,Male,17,8,99,93,93,89,Yes,Yes,Postgraduate,High,A
+1077,Female,18,4,83,68,66,66,Yes,No,Postgraduate,High,C
+1078,Male,16,8,98,99,99,94,Yes,Yes,High School,Low,A
+1079,Female,17,7,93,89,88,85,No,Yes,Graduate,Medium,A
+1080,Female,17,3,75,58,60,56,Yes,No,High School,Low,C
+1081,Male,18,2,73,51,49,46,Yes,Yes,Postgraduate,High,D
+1082,Male,16,4,80,70,67,68,Yes,Yes,Graduate,Medium,C
+1083,Female,17,4,81,69,71,68,Yes,Yes,Graduate,Medium,C
+1084,Male,18,2,69,55,57,52,Yes,No,Postgraduate,High,D
+1085,Male,16,5,82,77,80,73,Yes,Yes,Postgraduate,High,B
+1086,Male,18,2,69,55,55,54,Yes,No,High School,Low,D
+1087,Female,16,8,99,96,93,93,No,Yes,Postgraduate,High,A
+1088,Female,18,4,80,66,68,64,No,No,Graduate,Medium,C
+1089,Female,18,6,89,85,83,85,Yes,Yes,Graduate,Medium,B
+1090,Female,16,9,99,99,99,96,No,Yes,High School,Low,A
+1091,Female,17,4,80,66,65,66,No,No,Graduate,Medium,C
+1092,Female,18,2,71,52,49,47,No,No,Postgraduate,High,D
+1093,Male,18,9,99,99,99,96,Yes,Yes,High School,Low,A
+1094,Male,17,5,85,77,75,73,Yes,Yes,Postgraduate,High,B
+1095,Female,17,7,95,91,92,87,No,Yes,Postgraduate,High,A
+1096,Female,17,6,89,80,77,79,Yes,Yes,Graduate,Medium,B
+1097,Male,18,4,78,66,68,63,Yes,No,Postgraduate,High,C
+1098,Female,16,5,84,73,72,68,No,Yes,High School,Low,B
+1099,Male,17,2,67,55,54,54,Yes,Yes,Postgraduate,High,D
+1100,Female,16,2,71,53,53,50,No,No,High School,Low,D
+1101,Male,17,9,99,99,96,96,Yes,Yes,Graduate,Medium,A
+1102,Male,18,2,68,52,55,50,Yes,No,High School,Low,D
+1103,Male,16,8,99,97,99,95,Yes,Yes,High School,Low,A
+1104,Female,17,9,99,99,99,96,No,Yes,Postgraduate,High,A
+1105,Male,18,3,78,59,61,54,Yes,No,Postgraduate,High,C
+1106,Male,16,5,83,76,73,71,Yes,Yes,High School,Low,B
+1107,Female,17,9,99,99,97,95,No,Yes,Postgraduate,High,A
+1108,Female,16,5,84,78,81,77,Yes,Yes,Graduate,Medium,B
+1109,Male,18,5,87,73,72,73,Yes,Yes,High School,Low,B
+1110,Male,16,4,83,67,68,66,Yes,No,Graduate,Medium,C
+1111,Male,17,6,92,82,81,80,Yes,Yes,Postgraduate,High,B
+1112,Female,17,3,76,58,58,57,No,No,High School,Low,C
+1113,Male,16,2,73,56,59,52,Yes,Yes,High School,Low,C
+1114,Female,18,9,99,99,99,96,No,Yes,High School,Low,A
+1115,Female,17,8,99,95,97,89,Yes,Yes,Graduate,Medium,A
+1116,Female,18,9,99,99,99,99,Yes,Yes,Graduate,Medium,A
+1117,Male,17,6,89,79,82,76,Yes,Yes,Postgraduate,High,B
+1118,Male,18,9,99,99,97,97,Yes,Yes,Graduate,Medium,A
+1119,Female,18,9,99,99,97,95,Yes,Yes,Graduate,Medium,A
+1120,Female,18,9,99,99,99,97,Yes,Yes,Postgraduate,High,A
+1121,Male,17,2,71,54,51,49,Yes,Yes,Graduate,Medium,D
+1122,Male,18,4,80,70,69,68,Yes,No,Graduate,Medium,C
+1123,Female,17,5,85,76,74,73,Yes,Yes,Postgraduate,High,B
+1124,Male,16,6,93,85,88,82,Yes,Yes,Graduate,Medium,A
+1125,Female,16,6,92,81,84,79,No,Yes,High School,Low,B
+1126,Female,18,9,99,99,99,99,No,Yes,Graduate,Medium,A
+1127,Female,16,5,86,75,73,75,No,Yes,High School,Low,B
+1128,Female,18,9,99,99,99,96,Yes,Yes,Graduate,Medium,A
+1129,Male,16,7,98,86,89,86,Yes,Yes,Graduate,Medium,A
+1130,Male,18,9,99,99,97,96,Yes,Yes,Postgraduate,High,A
+1131,Male,16,9,99,99,98,97,Yes,Yes,Postgraduate,High,A
+1132,Female,18,3,78,60,63,59,No,No,Postgraduate,High,C
+1133,Female,18,2,71,51,49,50,No,Yes,Postgraduate,High,D
+1134,Male,17,3,78,63,65,63,Yes,Yes,Graduate,Medium,C
+1135,Male,18,6,87,79,78,79,Yes,Yes,High School,Low,B
+1136,Female,17,7,95,87,85,85,No,Yes,Postgraduate,High,A
+1137,Male,16,4,77,69,72,66,Yes,Yes,Graduate,Medium,C
+1138,Male,16,9,99,99,99,95,Yes,Yes,Postgraduate,High,A
+1139,Male,17,6,92,83,81,77,Yes,Yes,Graduate,Medium,B
+1140,Female,18,6,92,82,84,78,No,Yes,Graduate,Medium,B
+1141,Male,17,9,99,99,99,97,Yes,Yes,Graduate,Medium,A
+1142,Female,18,6,87,85,87,82,No,Yes,High School,Low,B
+1143,Male,18,9,99,99,99,99,Yes,Yes,High School,Low,A
+1144,Female,16,5,86,74,76,74,Yes,Yes,Postgraduate,High,B
+1145,Male,18,2,69,57,57,51,Yes,No,Postgraduate,High,C
+1146,Male,16,6,89,84,84,79,Yes,Yes,High School,Low,B
+1147,Male,18,7,96,90,89,90,Yes,Yes,High School,Low,A
+1148,Female,17,6,92,85,84,85,Yes,Yes,Graduate,Medium,B
+1149,Male,16,5,88,77,79,76,Yes,Yes,Graduate,Medium,B
+1150,Female,16,8,97,95,96,89,No,Yes,Graduate,Medium,A
